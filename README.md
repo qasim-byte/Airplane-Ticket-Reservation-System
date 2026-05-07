@@ -2,11 +2,11 @@
 
 A console-based airline ticket reservation and passenger management system developed in the C programming language. The project simulates core airport reservation operations such as route viewing, ticket booking, passenger information management, luggage handling, and departure console operations.
 
-#Overview
+# Overview
 
 The system provides a simple command-line interface for managing airline reservations and airport-related passenger services. It uses structured programming concepts, file handling, menus, functions, and structures in C.
 
-##The application includes:
+## The application includes:
 
 - Airline route and schedule viewing
 
