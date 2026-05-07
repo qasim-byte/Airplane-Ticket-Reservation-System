@@ -1,133 +1,133 @@
-Ticket Reservation System in C
+# Ticket Reservation System in C
 
 A console-based airline ticket reservation and passenger management system developed in the C programming language. The project simulates core airport reservation operations such as route viewing, ticket booking, passenger information management, luggage handling, and departure console operations.
 
-Overview
+#Overview
 
 The system provides a simple command-line interface for managing airline reservations and airport-related passenger services. It uses structured programming concepts, file handling, menus, functions, and structures in C.
 
-The application includes:
+##The application includes:
 
-Airline route and schedule viewing
+- Airline route and schedule viewing
 
-Passenger ticket booking
+- Passenger ticket booking
 
-Passenger information display
+- Passenger information display
 
-Luggage console operations
+- Luggage console operations
 
-Flight departure management
+- Flight departure management
 
-Login authentication system
+- Login authentication system
 
-File handling for storing passenger data
-
-
-
----
-
-Features
-
-Passenger Management
-
-Store passenger information
-
-Generate ticket details
-
-Assign seat numbers
-
-Save and retrieve passenger records
-
-
-Flight Reservation
-
-Book airline tickets
-
-View available flight routes
-
-Display weekly flight timings
-
-Select destination routes
-
-
-Luggage Console
-
-Manage luggage operations for multiple flights
-
-Simulate airport luggage processing
-
-
-Departure Console
-
-Handle departure-related passenger processing
-
-Manage flight-specific operations
+- File handling for storing passenger data
 
 
 
 ---
 
-Technologies Used
+# Features
 
-C Programming Language
+- Passenger Management
 
-Standard C Libraries
+- Store passenger information
 
-stdio.h
+- Generate ticket details
 
-stdlib.h
+- Assign seat numbers
 
-string.h
+- Save and retrieve passenger records
 
-time.h
 
-conio.h
+- Flight Reservation
+
+- Book airline tickets
+
+- View available flight routes
+
+- Display weekly flight timings
+
+- Select destination routes
+
+
+## Luggage Console
+
+- Manage luggage operations for multiple flights
+
+- Simulate airport luggage processing
+
+
+## Departure Console
+
+- Handle departure-related passenger processing
+
+- Manage flight-specific operations
+
+
+
+---
+
+# Technologies Used
+
+- C Programming Language
+
+- Standard C Libraries
+
+- stdio.h
+
+- stdlib.h
+
+- string.h
+
+- time.h
+
+- conio.h
 
 
 
 
 ---
 
-Project Structure
+# Project Structure
 
-Ticket Reservation System - 2.c
+## Ticket Reservation System.c
 
-Main components inside the source file:
+### Main components inside the source file:
 
-Function	Purpose
+#### Function	Purpose
 
-login()	Handles user authentication
-details()	Displays available routes and timings
-inputData()	Takes passenger booking information
-showData()	Displays stored passenger information
-luggage()	Handles luggage-related operations
-airline1() to airline4()	Flight departure operations
-Lairline1() to Lairline4()	Luggage processing for each flight
+- login()	Handles user authentication
+- details()	Displays available routes and timings
+- inputData()	Takes passenger booking information
+- showData()	Displays stored passenger information
+- luggage()	Handles luggage-related operations
+- airline1() to airline4()	Flight departure operations
+- Lairline1() to Lairline4()	Luggage processing for each flight
 
-
-
----
-
-How to Run
-
-Using GCC Compiler
-
-Step 1: Compile the Program
-
-gcc "Ticket Reservation System - 2.c" -o ticket_system
-
-Step 2: Run the Executable
-
-./ticket_system
-
-For Windows:
-
-ticket_system.exe
 
 
 ---
 
-System Workflow
+# How to Run
+
+``` Using GCC Compiler ```
+
+## Step 1: Compile the Program
+
+``` gcc "Ticket Reservation System - 2.c" -o ticket_system ```
+
+## Step 2: Run the Executable
+
+- ./ticket_system
+
+### For Windows:
+
+- ticket_system.exe
+
+
+---
+
+# System Workflow
 
 1. User logs into the system
 
@@ -137,13 +137,13 @@ System Workflow
 
 3. User can:
 
-View available routes
+- View available routes
 
-Book tickets
+- Book tickets
 
-Display passenger records
+- Display passenger records
 
-Exit system
+- Exit system
 
 
 
@@ -162,9 +162,9 @@ Departure console becomes available
 
 ---
 
-Sample Menu
+# Sample Menu
 
-WELCOME TO AqZ ECONOMY AIRLINES TICKET RESERVATION SYSTEM
+## WELCOME TO AqZ ECONOMY AIRLINES TICKET RESERVATION SYSTEM
 
 1. View Available Routes and Timings
 2. Book Tickets
@@ -174,95 +174,95 @@ WELCOME TO AqZ ECONOMY AIRLINES TICKET RESERVATION SYSTEM
 
 ---
 
-Concepts Demonstrated
+# Concepts Demonstrated
 
 This project demonstrates several important programming concepts:
 
-Structures in C
+- Structures in C
 
-File handling
+- File handling
 
-Functions and modular programming
+- Functions and modular programming
 
-Conditional statements
+- Conditional statements
 
-Loops and menu-driven systems
+- Loops and menu-driven systems
 
-User input handling
+- User input handling
 
-Console-based UI development
-
-
-
----
-
-Possible Future Improvements
-
-The project can be enhanced further by adding:
-
-Graphical User Interface (GUI)
-
-Database integration
-
-Online booking support
-
-Payment gateway simulation
-
-Admin dashboard
-
-Real-time seat availability
-
-Multi-user authentication
-
-Ticket cancellation feature
-
-Flight search system
-
-Dynamic pricing
+- Console-based UI development
 
 
 
 ---
 
-Limitations
+# Possible Future Improvements
 
-Console-based interface only
+## The project can be enhanced further by adding:
 
-Uses local file handling instead of databases
+- Graphical User Interface (GUI)
 
-Limited security for authentication
+- Database integration
 
-Windows-specific functions like conio.h and system("cls")
+- Online booking support
+
+- Payment gateway simulation
+
+- Admin dashboard
+
+- Real-time seat availability
+
+- Multi-user authentication
+
+- Ticket cancellation feature
+
+- Flight search system
+
+- Dynamic pricing
 
 
 
 ---
 
-Educational Purpose
+# Limitations
+
+### - Console-based interface only
+
+### - Uses local file handling instead of databases
+
+### - Limited security for authentication
+
+### - Windows-specific functions like conio.h and system("cls")
+
+
+
+---
+
+## Educational Purpose
 
 This project is suitable for:
 
-Programming Fundamentals
+- Programming Fundamentals
 
-Data Structures Lab
+- Data Structures Lab
 
-Introduction to Software Development
+- Introduction to Software Development
 
-Console Application Practice
+- Console Application Practice
 
-Academic Semester Projects
+- Academic Semester Projects
 
-
-
----
-
-Author
-
-Developed as a C programming project for learning and academic purposes.
 
 
 ---
 
-License
+# Author Remarks
 
-This project is open for educational and learning use.
+Developed as a C programming project for learning and academic purposes by Muhammad Qasim Ashfaq.
+
+
+---
+
+# License
+
+### This project is open for educational and learning use.
